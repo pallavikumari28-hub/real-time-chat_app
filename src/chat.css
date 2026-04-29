@@ -1,0 +1,97 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #62f9e7;
+}
+
+.app {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #e5ddd5;
+}
+
+.join {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.join input {
+  display: block;
+  margin: 10px 0;
+  padding: 10px;
+}
+
+.join button {
+  padding: 10px;
+  width: 100%;
+}
+
+.chat {
+  width: 350px;
+  height: 600px;
+  background: #efeae2;
+  display: flex;
+  flex-direction: column;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.header {
+  background: #075e54;
+  color: white;
+  padding: 10px;
+}
+
+.messages {
+  flex: 1;
+  padding: 10px;
+  overflow-y: auto;
+}
+
+.msg {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.msg.own {
+  justify-content: flex-end;
+}
+
+.bubble {
+  background: white;
+  padding: 10px;
+  border-radius: 10px;
+  margin: 5px;
+  max-width: 70%;
+}
+
+.msg.own .bubble {
+  background: #dcf8c6;
+}
+
+.author {
+  font-size: 12px;
+  color: gray;
+}
+
+.input {
+  display: flex;
+  padding: 10px;
+  background: #f0f0f0;
+}
+
+.input input {
+  flex: 1;
+  padding: 10px;
+}
+
+.input button {
+  padding: 10px;
+  background: #25d366;
+  border: none;
+  color: white;
+}
